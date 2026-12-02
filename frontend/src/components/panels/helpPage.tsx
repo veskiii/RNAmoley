@@ -388,8 +388,12 @@ const HelpPage = () => {
               Moreover, check <i>Show 3D alignment</i> box to view both original and refined structures in 3D view.</p>
               <br />
               <p>
-                It should be noted that the refinement feature is currently available only for the files that 
-                do not contain any non-RNA residues.
+                We strongly recommend performing the initial refinement using the default parameters, which provide a balanced 
+                trade-off between clash resolution and overall fold preservation for most RNA models. Because predicted structures 
+                often present multiple, co-occurring defects, parameter tuning is inherently empirical and context-dependent. If the 
+                default run is not fully satisfactory, users can iteratively adjust specific restraint weights - for instance, introducing
+                non-zero base-pair restraints if canonical pairs undergo distortion, or backbone restraints to regularize problematic 
+                conformational suites.
               </p>
               <h4
                 id="global-quality-summary"
